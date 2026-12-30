@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Avijeet Biswas — UI/UX Designer, Brand Identity Designer & CSE Student. Portfolio showcasing web interfaces, mobile apps, and brand systems." />
+  <title>Avijeet Biswas — UI/UX & Brand Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-dot"></span>
+        Avijeet<span class="accent">.</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark or Light Mode" title="Switch Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open Navigation Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse"></span>
+            Available for Remote & Freelance Projects
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Avijeet Biswas</span>
+          </h1>
+          <p class="hero-subtitle">
+            I craft <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
+          </p>
+          <p class="hero-desc">
+            UI/UX Designer, Brand Identity Specialist, and Computer Science & Engineering student based in Dhaka. I bridge clean visual systems with responsive frontend code.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Let's Talk</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">20+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">UI/UX</span>
+              <span class="stat-label">& Brand Systems</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Responsive Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="visual-card">
+            <div class="visual-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="visual-filename">portfolio.fig</span>
+            </div>
+            <div class="visual-body">
+              <div class="code-line"><span class="kw">const</span> <span class="var">designer</span> = {</div>
+              <div class="code-line indent"><span class="prop">name</span>: <span class="str">"Avijeet Biswas"</span>,</div>
+              <div class="code-line indent"><span class="prop">focus</span>: [<span class="str">"UI/UX"</span>, <span class="str">"Branding"</span>, <span class="str">"Web"</span>],</div>
+              <div class="code-line indent"><span class="prop">tools</span>: [<span class="str">"Figma"</span>, <span class="str">"Illustrator"</span>, <span class="str">"JS"</span>],</div>
+              <div class="code-line indent"><span class="prop">location</span>: <span class="str">"Dhaka, Bangladesh"</span>,</div>
+              <div class="code-line indent"><span class="prop">openToWork</span>: <span class="bool">true</span></div>
+              <div class="code-line">};</div>
+            </div>
+            <div class="visual-footer">
+              <span class="tag">Auto Layout</span>
+              <span class="tag">Design Systems</span>
+              <span class="tag">HTML / CSS / JS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Design Thinking Meets Engineering</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a multidisciplinary designer and B.Sc. in Computer Science & Engineering student at Uttara University, with a Diploma in Computer Technology and specialized UI/UX Design training from DIPTI.
+            </p>
+            <p>
+              From minimalist logos and full brand identity guidelines to responsive web and mobile interfaces in Figma, I focus on clarity, usability, and clean developer handoff. I collaborate with international clients and developers to turn ideas into polished digital products.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <h4>UI/UX & Prototyping</h4>
+                <p>Responsive web apps, mobile interfaces, wireframes, and component libraries.</p>
+              </div>
+              <div class="highlight-box">
+                <h4>Brand Identity</h4>
+                <p>Minimalist logos, typography systems, guidelines, and marketing visuals.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">Present</span>
+              <h4>Freelance UI/UX & Brand Designer</h4>
+              <p>Delivering responsive web UI, custom icons, email templates, and brand identities for global clients.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">Ongoing</span>
+              <h4>B.Sc. in Computer Science & Engineering</h4>
+              <p>Uttara University, Dhaka — Focusing on software engineering and web technologies.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-dot"></span>
+              <span class="timeline-date">Completed</span>
+              <h4>UI/UX Design Training & Computer Diploma</h4>
+              <p>UI/UX Design certification at DIPTI and Diploma in Computer Technology.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Capabilities</span>
+          <h2 class="section-title">Tools & Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>User flows, wireframing, interactive prototypes, and responsive design systems for desktop and mobile.</p>
+            <div class="skill-tags">
+              <span>Figma</span>
+              <span>Auto Layout</span>
+              <span>Design Systems</span>
+              <span>Prototyping</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3>Brand & Visual Design</h3>
+            <p>Memorable logos, brand identity books, social media kits, print flyers, and custom iconography.</p>
+            <div class="skill-tags">
+              <span>Adobe Illustrator</span>
+              <span>Photoshop</span>
+              <span>Canva</span>
+              <span>Brand Guidelines</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Frontend & Handoff</h3>
+            <p>Translating Figma frames into clean, semantic HTML, modern CSS, and interactive JavaScript.</p>
+            <div class="skill-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Git & GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Selected Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated dynamically by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Great</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Have a project or role in mind?</h3>
+            <p>
+              I'm open to freelance UI/UX design, brand identity projects, and remote frontend or product design opportunities. Drop a message and I'll get back to you soon.
+            </p>
+
+            <div class="contact-links">
+              <!-- Replace placeholders with your actual email & profile URLs -->
+              <a href="mailto:your.email@example.com" class="contact-link-item">
+                <span class="link-label">Email</span>
+                <span class="link-value">your.email@example.com</span>
+              </a>
+              <a href="https://www.behance.net/abavijeet" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="link-label">Behance</span>
+                <span class="link-value">behance.net/abavijeet</span>
+              </a>
+              <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="link-label">GitHub</span>
+                <span class="link-value">github.com/YOUR_GITHUB_USERNAME</span>
+              </a>
+              <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener noreferrer" class="contact-link-item">
+                <span class="link-label">LinkedIn</span>
+                <span class="link-value">linkedin.com/in/YOUR_LINKEDIN_USERNAME</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+              <small class="error-msg" id="nameError"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              <small class="error-msg" id="emailError"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <small class="error-msg" id="messageError"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Avijeet Biswas. Built with HTML, CSS & JavaScript.</p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-banner" id="modalBanner"></div>
+      <div class="modal-body">
+        <span class="modal-category" id="modalCategory"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-tags" id="modalTags"></div>
+        <div class="modal-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modalLink">View Case Study</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
